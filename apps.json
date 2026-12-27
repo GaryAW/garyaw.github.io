@@ -1,0 +1,32 @@
+{
+  "developer": "Gary Wilkinson",
+  "contact": "garyaw.app@gmail.com",
+  "apps": [
+    {
+      "id": "clockround",
+      "name": "ClockRound",
+      "blurb": "Reset every clock after a power cut or daylight saving, plus home job reminders.",
+      "platforms": "iPhone and iPad",
+      "price": "Free, Pro A$4.99 once",
+      "appStoreID": "6847879033",
+      "appStore": "https://apps.apple.com/au/app/clockround/id6847879033",
+      "support": "https://garyaw.github.io/clockround/",
+      "privacy": "https://garyaw.github.io/clockround/privacy.html",
+      "icon": "icons/clockround.png",
+      "accent": "#1f5fbf"
+    },
+    {
+      "id": "wiwtv",
+      "name": "WIWTv",
+      "blurb": "Keep track of every show you're watching, the next episode and where it's streaming.",
+      "platforms": "iPhone, iPad, Mac and Apple TV",
+      "price": "Free, Pro A$5.99 once",
+      "appStoreID": "6831443222",
+      "appStore": "https://apps.apple.com/au/app/wiwtv-what-im-watching/id6831443222",
+      "support": "https://garyaw.github.io/wiwtv/",
+      "privacy": "https://garyaw.github.io/wiwtv/privacy.html",
+      "icon": "icons/wiwtv.png",
+      "accent": "#5b3df5"
+    }
+  ]
+}

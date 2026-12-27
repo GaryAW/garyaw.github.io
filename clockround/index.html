@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClockRound – Support</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="ClockRound icon">
+  <h1>ClockRound</h1>
+  <p>Every clock in your home, one list. Reset them all after a power cut.</p>
+  <p class="store"><a class="store-button" href="https://apps.apple.com/au/app/clockround/id6847879033">Download on the App Store</a><br><span>Free for iPhone and iPad</span></p>
+</header>
+<nav><a href="#faq">Questions</a><a href="#contact">Contact</a><a href="privacy.html">Privacy</a></nav>
+<main>
+<p>ClockRound keeps a list of every clock in your home, with the steps to set each one. After a power cut, or when daylight saving starts or ends, it turns the list into a checklist so nothing gets missed. Full help is built into the app: <b>Settings ▸ Help</b>.</p>
+
+<h2 id="faq">Common questions</h2>
+<details><summary>The power's back on. Where do I start?</summary>
+<p>On the <b>Clocks</b> screen, tap <b>Power cut? Reset all clocks</b>. Every clock you set by hand gets a red cross. Set each one to the current time and tick it off. The checklist ends by itself when every clock is done, or after 3 days. ClockRound works without the internet, so it's there in a blackout.</p></details>
+<details><summary>How does ClockRound know when daylight saving changes?</summary>
+<p>From the time zone information built into your iPhone or iPad. There are no dates to type in, and it never asks for your location. Two weeks before a change your list becomes a checklist, and reminders come before and on the day.</p></details>
+<details><summary>I can't remember how to set my oven clock.</summary>
+<p>On the clock's page, tap <b>Search the web for steps</b> or <b>Find the manual (PDF)</b>. They work best with the make and model, usually on a label on the back or underneath. Save the steps with the clock, and you won't need to look again.</p></details>
+<details><summary>What are home jobs?</summary>
+<p>Reminders for jobs like changing the smoke alarm batteries. By default they come round with the clock changes, twice a year, or choose weekly to yearly. Tick them off like a clock.</p></details>
+<details><summary>Can my family use it too?</summary>
+<p>Yes. With iCloud sync on, go to <b>Settings ▸ Household ▸ Share with your household</b>. Everyone sees the same clocks and each other's ticks. Sharing your own household needs ClockRound Pro; joining someone else's is free.</p></details>
+<details><summary>My clocks aren't showing on my other device.</summary>
+<p>Check you're signed in to the same Apple Account on both, and that <b>Settings ▸ iCloud</b> in ClockRound is on. Changes usually arrive within a minute; opening the app on both helps. No internet? Carry on, and they catch up later.</p></details>
+<details><summary>How do I back up my clocks?</summary>
+<p><b>Settings ▸ Data ▸ Export</b> saves one file with every clock, photo, manual and tick. <b>Import backup</b> brings it back; it adds what's missing and never deletes anything.</p></details>
+<details><summary>What's in ClockRound Pro?</summary>
+<p>Unlimited clocks (Free has 5 you set by hand; clocks that set themselves don't count), unlimited home jobs (Free has 3), manuals stored in the app, and sharing your household. It's a single purchase of A$4.99, not a subscription, and Family Sharing covers your family.</p></details>
+<details><summary>I bought Pro on another device.</summary>
+<p>Open <b>Settings</b>, tap <b>Upgrade to Pro</b>, then <b>Restore Purchases</b>. You won't pay again.</p></details>
+<details><summary>I'm not getting reminders.</summary>
+<p>Open the iPhone's own <b>Settings</b> app, find <b>ClockRound</b>, tap <b>Notifications</b> and turn them on. In ClockRound, check <b>Settings ▸ Reminders</b>.</p></details>
+
+<h2 id="contact">Contact</h2>
+<div class="card">
+  <p>Still stuck, or have an idea? Email us. We usually reply within a couple of days.</p>
+  <p><a class="button" id="mail" href="#">Email ClockRound support</a></p>
+  <p class="muted">Address: <span id="address"></span></p>
+  <p class="muted" id="details-note">If you came from the app, your email will include the app version and your device model, so we can help. It never includes your clocks.</p>
+</div>
+</main>
+<footer>© 2026 <a href="../">Apps by Gary Wilkinson</a> · <a href="privacy.html">Privacy policy</a> · <a href="https://apps.apple.com/au/app/clockround/id6847879033">App Store</a></footer>
+<script>
+  // The one place ClockRound's support address lives (D13): change it here, no app update needed.
+  const address = "garyaw.app" + "@" + "gmail.com";
+  const query = new URLSearchParams(location.search);
+  const lines = ["", "", "––––", "ClockRound " + (query.get("version") || ""), query.get("os") || "", query.get("device") || ""];
+  const body = query.has("version") ? lines.join("\n") : "";
+  const mail = document.getElementById("mail");
+  mail.href = "mailto:" + address + "?subject=" + encodeURIComponent("ClockRound support") + (body ? "&body=" + encodeURIComponent(body) : "");
+  document.getElementById("address").textContent = address;
+  if (!query.has("version")) document.getElementById("details-note").style.display = "none";
+</script>
+</body>
+</html>

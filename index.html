@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps by Gary Wilkinson</title>
+<meta name="description" content="Simple, private apps for iPhone, iPad, Mac and Apple TV: ClockRound and WIWTv.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icons/clockround.png">
+</head>
+<body>
+<header>
+  <h1>Apps by Gary Wilkinson</h1>
+  <p>Simple, private apps for everyday things. No accounts, no ads, no tracking.</p>
+</header>
+<main>
+<article class="app" style="--a:#1f5fbf">
+  <img src="icons/clockround.png" alt="ClockRound icon">
+  <div class="body">
+    <h2>ClockRound</h2>
+    <p>Reset every clock after a power cut or daylight saving, plus home job reminders.</p>
+    <p class="meta">iPhone and iPad · Free, Pro A$4.99 once</p>
+    <p class="links"><a class="store" href="https://apps.apple.com/au/app/clockround/id6847879033">View on the App Store</a> <a href="clockround/">Support</a> <a href="clockround/privacy.html">Privacy</a></p>
+  </div>
+</article>
+<article class="app" style="--a:#5b3df5">
+  <img src="icons/wiwtv.png" alt="WIWTv icon">
+  <div class="body">
+    <h2>WIWTv</h2>
+    <p>Keep track of every show you're watching, the next episode and where it's streaming.</p>
+    <p class="meta">iPhone, iPad, Mac and Apple TV · Free, Pro A$5.99 once</p>
+    <p class="links"><a class="store" href="https://apps.apple.com/au/app/wiwtv-what-im-watching/id6831443222">View on the App Store</a> <a href="wiwtv/">Support</a> <a href="wiwtv/privacy.html">Privacy</a></p>
+  </div>
+</article>
+<section class="contact">
+  <h2>Contact</h2>
+  <p>Questions, problems or ideas about any app: <a id="mail" href="#">email Gary</a>. Each app's support page has the answers to common questions, and the app's own <b>Settings ▸ Help</b> has more.</p>
+  <p class="muted">Address: <span id="address"></span>. Please don't send passwords or payment details.</p>
+</section>
+</main>
+<footer>© 2026 Gary Wilkinson · Adelaide, South Australia</footer>
+<script>
+  // The one place the contact address lives on this page.
+  const address = "garyaw.app" + "@" + "gmail.com";
+  document.getElementById("mail").href = "mailto:" + address + "?subject=" + encodeURIComponent("App support");
+  document.getElementById("address").textContent = address;
+</script>
+</body>
+</html>

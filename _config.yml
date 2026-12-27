@@ -1,0 +1,3 @@
+exclude:
+  - old-sites
+  - README.md
