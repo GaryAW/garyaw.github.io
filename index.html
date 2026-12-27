@@ -34,7 +34,9 @@
 </article>
 <section class="contact">
   <h2>Contact</h2>
-  <p>Questions, problems or ideas about any app: <a id="mail" href="#">email Gary</a>. Each app's support page has the answers to common questions, and the app's own <b>Settings ▸ Help</b> has more.</p>
+  <p>Questions, problems or ideas? Choose the app, so your email says which one it's about:</p>
+  <p class="mail"><a class="mailbtn" data-app="ClockRound" style="--a:#1f5fbf" href="#">Email about ClockRound</a> <a class="mailbtn" data-app="WIWTv" style="--a:#5b3df5" href="#">Email about WIWTv</a></p>
+  <p>Each app's support page answers common questions, and the app's own <b>Settings ▸ Help</b> has more. The quickest way is <b>Contact support</b> in the app, which adds the app version and your device model.</p>
   <p class="muted">Address: <span id="address"></span>. Please don't send passwords or payment details.</p>
 </section>
 </main>
@@ -42,7 +44,10 @@
 <script>
   // The one place the contact address lives on this page.
   const address = "garyaw.app" + "@" + "gmail.com";
-  document.getElementById("mail").href = "mailto:" + address + "?subject=" + encodeURIComponent("App support");
+  // Every email names its app in the subject, such as "ClockRound support".
+  document.querySelectorAll(".mailbtn").forEach(function (link) {
+    link.href = "mailto:" + address + "?subject=" + encodeURIComponent(link.dataset.app + " support");
+  });
   document.getElementById("address").textContent = address;
 </script>
 </body>

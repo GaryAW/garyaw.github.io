@@ -22,3 +22,4 @@ footer { text-align:center; color:var(--muted); font-size:14px; padding:24px; }
   :root { --ink:#eceef2; --muted:#a3a9b3; --line:#2c313a; --bg:#0f1115; --card:#1a1d23; }
   .contact h2 { color:#9fc0ff; } a { color:#8fb6ff; }
 }
+.mailbtn { display:inline-block; margin:4px 10px 4px 0; background:var(--a); color:#fff !important; padding:10px 18px; border-radius:12px; font-weight:700; text-decoration:none; }
