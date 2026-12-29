@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreezerTally – Support</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="FreezerTally icon">
+  <h1>FreezerTally</h1>
+  <p>Know what's in the freezer, and what to eat tonight.</p>
+  <!-- After release: the App Store button goes here, as on the ClockRound page. -->
+</header>
+<nav><a href="#faq">Questions</a><a href="#contact">Contact</a><a href="privacy.html">Privacy</a></nav>
+<main>
+<p>FreezerTally gives each batch of food a number. Write the number on the lid, and the app remembers what it is, how many packs are left and when to eat it by. Full help is built into the app: <b>Settings ▸ Help</b>.</p>
+
+<h2 id="faq">Common questions</h2>
+<details><summary>How does it work?</summary>
+<p>Tap <b>Add</b>, choose the food and say how many packs you made. The app shows a number: write it on every lid or bag of that batch. When you take a pack out, tap <b>Took one out</b>. That's all.</p></details>
+<details><summary>What are we eating tonight?</summary>
+<p>Open the <b>Tonight</b> tab and set how many people are eating. It suggests the food to eat first and works out how many packs to take. Tap <b>Surprise me again</b> for other ideas. Food past its eat-by date is never suggested; it's listed separately so you can decide.</p></details>
+<details><summary>Where do the eat-by dates come from?</summary>
+<p>From a built-in guide to how long food keeps its best quality in a freezer at −18 °C or colder. The sources are named in <b>Settings ▸ Freezer guide</b>. You can change the time for any item or food. <b>The times are about taste and texture. They don't replace food safety advice.</b></p></details>
+<details><summary>My tubs already have numbers. Can I keep them?</summary>
+<p>Yes. Set a <b>Start number</b> in <b>Settings</b>, or tap <b>Use a different number</b> while adding an item. A tub with a number on it for good can keep it: open the finished item and tap <b>Use number … again</b>.</p></details>
+<details><summary>I took out the wrong one.</summary>
+<p>Tap <b>Undo</b> at the bottom of the screen, or open the item and tap <b>+</b>. If it has already moved to <b>Finished</b>, open it there and tap <b>Put it back</b>.</p></details>
+<details><summary>How do I add the widget?</summary>
+<p>Touch and hold the Home Screen, tap <b>Edit</b>, then <b>Add Widget</b>, and choose <b>FreezerTally</b>. The small one shows the next food to eat, the medium one the next three.</p></details>
+<details><summary>What can I ask Siri?</summary>
+<p>“What's number 27 in FreezerTally?”, “Took one out of number 27 in FreezerTally” and “What are we eating tonight in FreezerTally?” The same three are in the Shortcuts app.</p></details>
+<details><summary>Can my household use it too?</summary>
+<p>Yes. With iCloud on, go to <b>Settings ▸ Household ▸ Share with your household</b>. Everyone sees the same food and the same numbers. Sharing your own list needs FreezerTally Pro; joining someone else's is free.</p></details>
+<details><summary>My food isn't showing on my other device.</summary>
+<p>Check you're signed in to the same Apple Account on both, and that iCloud is on for FreezerTally in the iPhone's own <b>Settings</b> app. Changes usually arrive within a minute; opening the app on both helps. No internet? Carry on, and they catch up later.</p></details>
+<details><summary>How do I back up my list?</summary>
+<p><b>Settings ▸ Data ▸ Export</b> saves one file with every item, photo and number. <b>Import backup…</b> brings it back: it adds what's missing and never deletes anything.</p></details>
+<details><summary>What's in FreezerTally Pro?</summary>
+<p>The free version holds 10 items in the freezer at once, and each can have several packs. Pro adds unlimited items, sharing with your household, more freezers with drawers and shelves, Duplicate, more reminders, Plan tomorrow, a printed list for the freezer door, and totals. It's a single purchase of A$4.99, not a subscription, and Family Sharing covers your family.</p></details>
+<details><summary>I bought Pro on another device.</summary>
+<p>Open <b>Settings</b>, tap <b>Upgrade to Pro</b>, then <b>Restore Purchases</b>. You won't pay again.</p></details>
+<details><summary>I'm not getting reminders.</summary>
+<p>Open the iPhone's own <b>Settings</b> app, find <b>FreezerTally</b>, tap <b>Notifications</b> and turn them on. In FreezerTally, check <b>Settings ▸ Reminders</b>. There is never more than one a day.</p></details>
+
+<h2 id="contact">Contact</h2>
+<div class="card">
+  <p>Still stuck, or have an idea? Email us. We usually reply within a couple of days.</p>
+  <p><a class="button" id="mail" href="#">Email FreezerTally support</a></p>
+  <p class="muted">Address: <span id="address"></span></p>
+  <p class="muted" id="details-note">If you came from the app, your email will include the app version and your device model, so we can help. It never includes your food.</p>
+</div>
+</main>
+<footer>© 2026 <a href="../">Apps by Gary Wilkinson</a> · <a href="privacy.html">Privacy policy</a></footer>
+<script>
+  // The one place FreezerTally's support address lives: change it here. The app's own Email support button has the address too.
+  const address = "garyaw.app" + "@" + "gmail.com";
+  const query = new URLSearchParams(location.search);
+  const lines = ["", "", "––––", "FreezerTally " + (query.get("version") || ""), query.get("os") || "", query.get("device") || ""];
+  const body = query.has("version") ? lines.join("\n") : "";
+  const mail = document.getElementById("mail");
+  mail.href = "mailto:" + address + "?subject=" + encodeURIComponent("FreezerTally support") + (body ? "&body=" + encodeURIComponent(body) : "");
+  document.getElementById("address").textContent = address;
+  if (!query.has("version")) document.getElementById("details-note").style.display = "none";
+</script>
+</body>
+</html>
